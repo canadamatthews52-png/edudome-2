@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a69a8b3e36a491946901895682f38847, type: 3}
+  m_Name: ObjectData_Material
+  m_EditorClassIdentifier: 
+  Material:
+  - {fileID: 2100000, guid: c816aa729b2626c4db77487f9ef82aa5, type: 2}
+  - {fileID: 2100000, guid: 8f7c1dab8678c924c87938ba1f000b83, type: 2}
+  Posters:
+  - {fileID: 2100000, guid: be61bdffd85a6674f924d4e10d502d5b, type: 2}
+  - {fileID: 2100000, guid: 87c324934505ecc499c20870d8ad3c9c, type: 2}
+  - {fileID: 2100000, guid: 8b2ba397959ce4a44893babc692ff7a2, type: 2}
+  - {fileID: 2100000, guid: 40fc49cd61952af4cadc187546cfbbc9, type: 2}
+  - {fileID: 2100000, guid: 655a91113cb661147a4c62e57997aba4, type: 2}
+  - {fileID: 2100000, guid: 0b0ab498611a4a6468c0775598e303c0, type: 2}
+  - {fileID: 2100000, guid: 0beda9b400aad594d8f70185206fc8d1, type: 2}

@@ -1,0 +1,1356 @@
+fileFormatVersion: 2
+guid: ad77d48ad850faa41b2cc48b01462b1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4212416086470039086
+    second: PartyWaveSheet_0
+  - first:
+      213: 8748040264616731255
+    second: PartyWaveSheet_1
+  - first:
+      213: 4552908732587000610
+    second: PartyWaveSheet_2
+  - first:
+      213: -3424040109649426438
+    second: PartyWaveSheet_3
+  - first:
+      213: -3621240082021229185
+    second: PartyWaveSheet_4
+  - first:
+      213: 6666236716347018318
+    second: PartyWaveSheet_5
+  - first:
+      213: -7419906494034370559
+    second: PartyWaveSheet_6
+  - first:
+      213: 4771288113264304209
+    second: PartyWaveSheet_7
+  - first:
+      213: -5975609267266070694
+    second: PartyWaveSheet_8
+  - first:
+      213: -1550868856613932273
+    second: PartyWaveSheet_9
+  - first:
+      213: -1562280930158451721
+    second: PartyWaveSheet_10
+  - first:
+      213: 5488348133268610860
+    second: PartyWaveSheet_11
+  - first:
+      213: 5508283082834045916
+    second: PartyWaveSheet_12
+  - first:
+      213: -2181049623385454468
+    second: PartyWaveSheet_13
+  - first:
+      213: -3910870814321343433
+    second: PartyWaveSheet_14
+  - first:
+      213: 6889030371336775765
+    second: PartyWaveSheet_15
+  - first:
+      213: -2891791027507002568
+    second: PartyWaveSheet_16
+  - first:
+      213: -7102431841009205736
+    second: PartyWaveSheet_17
+  - first:
+      213: -9057190591109570540
+    second: PartyWaveSheet_18
+  - first:
+      213: 6435662061020540573
+    second: PartyWaveSheet_19
+  - first:
+      213: -7454424206981402722
+    second: PartyWaveSheet_20
+  - first:
+      213: 2401965696358166489
+    second: PartyWaveSheet_21
+  - first:
+      213: -1743854829763681003
+    second: PartyWaveSheet_22
+  - first:
+      213: 2112304813817766281
+    second: PartyWaveSheet_23
+  - first:
+      213: -4288084359144184965
+    second: PartyWaveSheet_24
+  - first:
+      213: -1650381831514536324
+    second: PartyWaveSheet_25
+  - first:
+      213: 2628048470808486484
+    second: PartyWaveSheet_26
+  - first:
+      213: 7295415776444483545
+    second: PartyWaveSheet_27
+  - first:
+      213: -1646688379845137158
+    second: PartyWaveSheet_28
+  - first:
+      213: 5634562571406668756
+    second: PartyWaveSheet_29
+  - first:
+      213: 1907905134662893867
+    second: PartyWaveSheet_30
+  - first:
+      213: -3329514162911272087
+    second: PartyWaveSheet_31
+  - first:
+      213: 3129704866588565139
+    second: PartyWaveSheet_32
+  - first:
+      213: 7899700018631363931
+    second: PartyWaveSheet_33
+  - first:
+      213: -237245984060682877
+    second: PartyWaveSheet_34
+  - first:
+      213: 212873284450428858
+    second: PartyWaveSheet_35
+  - first:
+      213: 7574328669330486898
+    second: PartyWaveSheet_36
+  - first:
+      213: 3078207164626946700
+    second: PartyWaveSheet_37
+  - first:
+      213: 846870642291995180
+    second: PartyWaveSheet_38
+  - first:
+      213: -1739723536042332664
+    second: PartyWaveSheet_39
+  - first:
+      213: 5011902331098408289
+    second: PartyWaveSheet_40
+  - first:
+      213: -53721062575735720
+    second: PartyWaveSheet_41
+  - first:
+      213: 6480899925066708599
+    second: PartyWaveSheet_42
+  - first:
+      213: -7150445434116572310
+    second: PartyWaveSheet_43
+  - first:
+      213: 3041943469748609661
+    second: PartyWaveSheet_44
+  - first:
+      213: 5140409391337739234
+    second: PartyWaveSheet_45
+  - first:
+      213: 2491321297297073543
+    second: PartyWaveSheet_46
+  - first:
+      213: -8216872389519075901
+    second: PartyWaveSheet_47
+  - first:
+      213: -6748143782313365470
+    second: PartyWaveSheet_48
+  - first:
+      213: -2230914972480131979
+    second: PartyWaveSheet_49
+  - first:
+      213: -8085951429905262314
+    second: PartyWaveSheet_50
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PartyWaveSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d9efcf33ed7a85c0800000000000000
+      internalID: -4212416086470039086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7726b458548476970800000000000000
+      internalID: 8748040264616731255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2234f94be5e2f2f30800000000000000
+      internalID: 4552908732587000610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_3
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af708af59ad5b70d0800000000000000
+      internalID: -3424040109649426438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_4
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7dd7b0e455cebdc0800000000000000
+      internalID: -3621240082021229185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_5
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4cc78a69fa338c50800000000000000
+      internalID: 6666236716347018318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_6
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100a7742b52370990800000000000000
+      internalID: -7419906494034370559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_7
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150a9287245073240800000000000000
+      internalID: 4771288113264304209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57d214180f521da0800000000000000
+      internalID: -5975609267266070694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_9
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f037f44edf43a7ae0800000000000000
+      internalID: -1550868856613932273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f3e98675c9a15ae0800000000000000
+      internalID: -1562280930158451721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f57277c878a2c40800000000000000
+      internalID: 5488348133268610860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 768
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdbed9a974a517c40800000000000000
+      internalID: 5508283082834045916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c784c985cea5bb1e0800000000000000
+      internalID: -2181049623385454468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_14
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7340fed07bbc9b9c0800000000000000
+      internalID: -3910870814321343433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_15
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558e7628f90ca9f50800000000000000
+      internalID: 6889030371336775765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_16
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83388c0c16b4ed7d0800000000000000
+      internalID: -2891791027507002568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_17
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81ef833fed71f6d90800000000000000
+      internalID: -7102431841009205736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_18
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41067e9f4256e4280800000000000000
+      internalID: -9057190591109570540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_19
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e66910c80105950800000000000000
+      internalID: 6435662061020540573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_20
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9fecc1dda09c8890800000000000000
+      internalID: -7454424206981402722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df2a1e131f755120800000000000000
+      internalID: 2401965696358166489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515261c85459cc7e0800000000000000
+      internalID: -1743854829763681003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_23
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981a4f4690a605d10800000000000000
+      internalID: 2112304813817766281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_24
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b736d4e9ef9ad74c0800000000000000
+      internalID: -4288084359144184965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 512
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7641d4e77aa819e0800000000000000
+      internalID: -1650381831514536324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4526c030924b87420800000000000000
+      internalID: 2628048470808486484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_27
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d701c3fef58e3560800000000000000
+      internalID: 7295415776444483545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_28
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc219f94a9c529e0800000000000000
+      internalID: -1646688379845137158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_29
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3f7653eccf13e40800000000000000
+      internalID: 5634562571406668756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_30
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21c9b88c9d3a7a10800000000000000
+      internalID: 1907905134662893867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_31
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 963aa0562803bc1d0800000000000000
+      internalID: -3329514162911272087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_32
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39e92d88ef1fe6b20800000000000000
+      internalID: 3129704866588565139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_33
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5d4ba2005f51ad60800000000000000
+      internalID: 7899700018631363931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_34
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38dcca3d80225bcf0800000000000000
+      internalID: -237245984060682877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_35
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7a6d5df1744f200800000000000000
+      internalID: 212873284450428858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_36
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27630835bcb6d1960800000000000000
+      internalID: 7574328669330486898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_37
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8ac6a07b1df7ba20800000000000000
+      internalID: 3078207164626946700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_38
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 256
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c22758cbc50b0cb00800000000000000
+      internalID: 846870642291995180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80e6fc259a24bd7e0800000000000000
+      internalID: -1739723536042332664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_40
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 165a21ead9add8540800000000000000
+      internalID: 5011902331098408289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_41
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c773c6af4214ff0800000000000000
+      internalID: -53721062575735720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_42
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776f4720528c0f950800000000000000
+      internalID: 6480899925066708599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_43
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6bfaa923c384cc90800000000000000
+      internalID: -7150445434116572310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_44
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d726f250877273a20800000000000000
+      internalID: 3041943469748609661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_45
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e394ca3b17665740800000000000000
+      internalID: 5140409391337739234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_46
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785e1c23583f29220800000000000000
+      internalID: 2491321297297073543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c5100ab81ec7fd80800000000000000
+      internalID: -8216872389519075901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_48
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22073f1bbf6c952a0800000000000000
+      internalID: -6748143782313365470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ca83507a23a01e0800000000000000
+      internalID: -2230914972480131979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PartyWaveSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 0
+        width: 142
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6195f65040ee8cf80800000000000000
+      internalID: -8085951429905262314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

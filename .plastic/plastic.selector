@@ -1,0 +1,4 @@
+repository "edudome 2/edudome 2@20067667709427@cloud"
+  path "/"
+    br "/main"
+    co "/main"
